@@ -80,6 +80,9 @@ function sagecell_setup(){
     service ssh start
     # run rsyslog
     service rsyslog start
+    sleep 5
+    echo "Checking /dev/log..."
+    ls -l /dev/log
     configure_sagecell
     file_register_environment_variables /etc/profile
 }
